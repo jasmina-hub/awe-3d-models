@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zeus 3D Model | Ancient World Explorers</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      background: #101010;
+      color: #eee8dc;
+      font-family: Georgia, serif;
+      text-align: center;
+    }
+    h1 {
+      color: #d4af37;
+      margin: 25px 10px;
+    }
+    model-viewer {
+      width: 100%;
+      height: 75vh;
+      min-height: 450px;
+      background: #101010;
+    }
+    p {
+      color: #eee8dc;
+      padding: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1>ZEUS — King of the Gods</h1>
+  <model-viewer
+    src="./19060.glb"
+    alt="Full body 3D model of Zeus"
+    camera-controls
+    auto-rotate
+    ar
+    ar-modes="webxr scene-viewer quick-look"
+    shadow-intensity="1"
+    exposure="1">
+  </model-viewer>
+  <p>Rotate, zoom and explore the 3D figure of Zeus.</p>
+  <p>Ancient World Explorers</p>
+</body>
+</html>
